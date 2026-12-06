@@ -15,7 +15,7 @@
   "license": "ISC",
   "dependencies": {
     "lib0": "^0.2.114",
-    "ws": "^8.18.3",
+    "ws": "^8.23.1",
     "y-websocket": "^1.5.0",
     "yjs": "^13.6.27"
   },
